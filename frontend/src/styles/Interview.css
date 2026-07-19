@@ -1,0 +1,201 @@
+.interview-page {
+  min-height: 100vh;
+  background: #f8fafc;
+  padding: 40px 24px 64px;
+}
+
+.interview-container {
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+.page-heading h1 {
+  font-size: 26px;
+  font-weight: 700;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.01em;
+}
+
+.page-heading p {
+  font-size: 14px;
+  color: #64748b;
+  margin-top: 6px;
+}
+
+.inline-message {
+  font-size: 13px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+.inline-message--error {
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+}
+
+/* Cards */
+.interview-card {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 24px;
+  margin-top: 20px;
+}
+
+.section-label {
+  font-size: 11px;
+  font-weight: 600;
+  color: #64748b;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+/* Form */
+.form-group {
+  display: flex;
+  flex-direction: column;
+  margin-bottom: 16px;
+}
+
+.form-group label {
+  font-size: 13px;
+  font-weight: 500;
+  color: #374151;
+  margin-bottom: 6px;
+}
+
+.form-group select,
+.form-group textarea {
+  padding: 10px 12px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  outline: none;
+  font-family: inherit;
+  transition: border-color 0.15s, box-shadow 0.15s;
+}
+
+.form-group select {
+  background: #ffffff;
+  cursor: pointer;
+}
+
+.form-group textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-group select:focus,
+.form-group textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.question-box {
+  padding: 16px;
+  background: #eff6ff;
+  border: 1px solid #dbeafe;
+  border-radius: 10px;
+  font-size: 14px;
+  color: #1e3a8a;
+  line-height: 1.6;
+  margin-top: 8px;
+}
+
+/* Feedback */
+.feedback-card {
+  border-color: #dcfce7;
+  background: #f8fdf9;
+}
+
+.feedback-text {
+  white-space: pre-wrap;
+  font-family: inherit;
+  font-size: 14px;
+  color: #1e293b;
+  line-height: 1.6;
+  margin: 8px 0 0 0;
+}
+
+/* Buttons */
+.btn {
+  border: none;
+  padding: 11px 20px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 600;
+  transition: background-color 0.15s, border-color 0.15s;
+}
+
+.btn:disabled {
+  cursor: not-allowed;
+  opacity: 0.6;
+}
+
+.btn-primary {
+  background: #2563eb;
+  color: #ffffff;
+  width: 100%;
+}
+
+.btn-primary:hover:not(:disabled) {
+  background: #1d4ed8;
+}
+
+/* ---------- Dark mode ---------- */
+html.dark .interview-page {
+  background: #0f172a;
+}
+
+html.dark .page-heading h1 {
+  color: #f1f5f9;
+}
+
+html.dark .page-heading p {
+  color: #94a3b8;
+}
+
+html.dark .interview-card {
+  background: #1e293b;
+  border-color: #334155;
+}
+
+html.dark .feedback-card {
+  background: #14261a;
+  border-color: #166534;
+}
+
+html.dark .section-label {
+  color: #94a3b8;
+}
+
+html.dark .form-group label {
+  color: #cbd5e1;
+}
+
+html.dark .form-group select,
+html.dark .form-group textarea {
+  background: #0f172a;
+  border-color: #475569;
+  color: #f1f5f9;
+}
+
+html.dark .question-box {
+  background: #1e3a5f;
+  border-color: #1e40af;
+  color: #dbeafe;
+}
+
+html.dark .feedback-text {
+  color: #e2e8f0;
+}
+
+html.dark .inline-message--error {
+  background: #2a1a1a;
+  border-color: #7f1d1d;
+  color: #fca5a5;
+}

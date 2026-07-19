@@ -1,0 +1,33 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  transition: 0.3s;
+}
+
+body.light {
+  background: #f8fafc;
+  color: #111827;
+}
+
+body.dark {
+  background: #111827;
+  color: white;
+}
+
+body.dark input,
+body.dark select,
+body.dark textarea {
+  background: #1f2937;
+  color: white;
+  border: 1px solid #374151;
+}
+
+body.dark pre,
+body.dark .card {
+  background: #1f2937;
+  color: white;
+}
+
+body.dark button {
+  transition: 0.3s;
+}
